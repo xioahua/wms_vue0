@@ -1,0 +1,31 @@
+/*全局样式表*/
+html, body, #app {
+  height: 100%; /*页面有背景图片，不能加这个，否则页面无法点击*!*/
+  margin: 0;
+  padding: 0;
+  font-size: 14px;
+  min-width: 1366px;
+}
+
+.el-breadcrumb {    /*面包屑导航样式*/
+  background-color: #F5F5F5;
+  padding: 15px 0 15px 15px;
+}
+.el-card{
+  box-shadow: 0 1px 1px rgba(0,0,0,0.15) !important;
+  min-height: 800px;
+}
+
+.el-table{
+  margin-top: 15px;
+}
+
+.el-pagination{
+  margin-top: 20px;
+}
+.el-dialog{
+  border-radius: 10px !important;
+}
+a{    /*设置全局a标签无下划线*/
+  text-decoration:none;
+}
