@@ -11,13 +11,13 @@ import 'element-ui/lib/theme-chalk/index.css';
 Vue.use(ElementUI)
 //axios注册并配置根路径
 import axios from 'axios'
-// axios.defaults.baseURL = 'http://localhost:8080/SMS/'
-axios.defaults.baseURL = 'http://1.15.187.57:8080/SMS/'
-// axios.defaults.baseURL = 'http://59.74.48.24:8080/SMS/'
+// axios.defaults.baseURL = 'http://localhost:8080/SMS/',
+axios.defaults.baseURL = 'http://1.15.187.57:8080/SMS/',
+// axios.defaults.baseURL = 'http://59.74.48.24:8080/SMS/',
 Vue.prototype.$http= axios;
 
 //MD5加密
-import md5 from 'js-md5';
+import md5 from 'js-md5'
 Vue.prototype.$md5 = md5
 
 //全局导入Echarts
@@ -26,6 +26,18 @@ Vue.prototype.$md5 = md5
 
 axios.defaults.withCredentials = true       //每次请求都带上浏览器的cookie
 Vue.config.productionTip = false
+
+//导入进度条
+import NProgress from 'nprogress'
+import 'nprogress/nprogress.css'
+axios.interceptors.request.use(config =>{
+  NProgress.start();
+  return config;
+})
+axios.interceptors.response.use(config =>{
+  NProgress.done();
+  return config;
+})
 
 /* eslint-disable no-new */
 new Vue({

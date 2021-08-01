@@ -11,10 +11,12 @@
   },
   "dependencies": {
     "axios": "^0.21.1",
+    "babel-plugin-remove-console": "^1.0.1",
     "echarts": "^4.9.0",
     "element-ui": "^2.15.0",
     "js-md5": "^0.7.3",
     "lodash": "^4.17.21",
+    "nprogress": "^0.2.0",
     "vue": "^2.5.2",
     "vue-axios": "^3.2.2",
     "vue-router": "^3.0.1"
