@@ -12,7 +12,8 @@ Vue.use(ElementUI)
 //axios注册并配置根路径
 import axios from 'axios'
 // axios.defaults.baseURL = 'http://localhost:8080/SMS/',
-axios.defaults.baseURL = 'http://1.15.187.57:8080/SMS/',
+//axios.defaults.baseURL = 'http://1.15.187.57:8080/SMS/',
+axios.defaults.baseURL = 'http://1.15.72.67:8080/SMS/',
 // axios.defaults.baseURL = 'http://59.74.48.24:8080/SMS/',
 Vue.prototype.$http= axios;
 
