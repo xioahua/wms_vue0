@@ -1,6 +1,6 @@
 # wms_vue
 
-> A Vue.js project
+仓库管理系统（最新版git from gitee）
 
 ## Build Setup
 
